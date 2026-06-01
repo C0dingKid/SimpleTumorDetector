@@ -1,0 +1,28 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+data/
+runs/
+predictions/
+*.onnx
+*.engine
+
+# Allow the published checkpoint, block any other *.pt
+*.pt
+!models/best.pt
+
+.env
+.env.local
+*.log
+.ipynb_checkpoints/
+
+.DS_Store
+Thumbs.db
+
+# Personal / editor-specific
+.claude/
+New Text Document.txt
